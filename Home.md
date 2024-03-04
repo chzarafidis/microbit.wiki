@@ -1,6 +1,7 @@
 # microbit
-https://www.youtube.com/@microbit_edu/videos 
-https://makecode.microbit.org/ 
+https://makecode.microbit.org/  
+https://www.youtube.com/@microbit_edu/videos  
+
 
 # gigo
 ## Επεκτάσεις 
